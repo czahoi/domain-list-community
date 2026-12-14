@@ -103,6 +103,7 @@ include:zotero
 ankiuser.net
 ankiweb.net
 chemequations.com # 线上化学方程式！
+full:courses.myecnu.org # ECNU·课栈
 divdyn.com
 geogebra.org
 githubhelp.com
@@ -219,7 +220,6 @@ include:sb
 include:setapp
 include:sharethis
 include:slideshare
-include:sourceforge
 include:squareup
 include:startpage
 include:steemit
