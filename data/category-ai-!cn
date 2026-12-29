@@ -16,6 +16,7 @@ include:meta-ai
 include:openai
 include:perplexity
 include:poe
+include:suno
 include:windsurf
 include:xai
 include:youmind
@@ -57,14 +58,13 @@ qwenlm.ai
 # Tabbit
 tabbit.ai
 
+# Kling
+kling.ai
+
 # Lovable
 lovable.app
 lovable.dev
 lovableproject.com
-
-# Suno
-suno.ai
-suno.com
 
 # v0 (Vercel)
 v0.app
